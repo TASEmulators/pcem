@@ -1,3 +1,12 @@
+pcem (17+st-3) unstable; urgency=medium
+
+  * report framerate changes (for svga)
+  * add higher clock speed models for Pentium and Cyrix #20
+  * fix mismatching function prototypes #22
+  * backport S/VGA timing fix from 86Box #13
+    
+ -- Clement Gallet <clement.gallet@ens-lyon.org>  Mon, 8 Dec 2026 00:00:00 +0000
+
 pcem (17+st-2) unstable; urgency=medium
 
   * Fix "voodoo 3 card fails dxdiag's Direct3D spinning cube test" #10 
